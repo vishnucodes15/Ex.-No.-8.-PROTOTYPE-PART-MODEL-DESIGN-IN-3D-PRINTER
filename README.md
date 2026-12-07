@@ -38,7 +38,8 @@
 ###   7.  Open the file from the USB storage and select the Print option.
 
 ## Output:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e86f6df4-ec31-44e0-9894-b8c5aa2b8b01" />
+
+<img width="397" height="387" alt="image" src="https://github.com/user-attachments/assets/feb365cb-80cb-4416-a4ec-79bbf0febb4c" />
 
 
 ### Name: Sre Vishnu Priyar L N
